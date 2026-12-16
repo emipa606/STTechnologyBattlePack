@@ -21,4 +21,14 @@
   <STPTeamShield.label>团体盾科技</STPTeamShield.label>
   <!-- EN: 学习仿制庇佑者护盾,可以同时保护多名队友. -->
   <STPTeamShield.description>学习仿制庇佑者护盾,可以同时保护多名队友.</STPTeamShield.description>
+  <!-- EN: Turret Beacon -->
+  <!-- EN: Learn how to craft turret beacons, which can summon temporary turrets to assist in defense. -->
+  <!-- EN: Energy Field -->
+  <!-- EN: Learn how to craft a portable energy field that allows the wearer to affect allies or enemies within a small radius. -->
+  <!-- EN: Grenade Belt -->
+  <!-- EN: Learn how to craft a grenade belt, which allows you to throw grenades while using other weapons. -->
+  <!-- EN: Energy Shield Technology -->
+  <!-- EN: Allows you to craft ST-model single-person shields that can withstand any attack without preventing the user from firing. -->
+  <!-- EN: Group Shield Technology -->
+  <!-- EN: Learn to replicate the Protector’s Shield, which can protect multiple teammates at once. -->
 </LanguageData>

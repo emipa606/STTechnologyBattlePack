@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <!-- EN: 射击精灵 -->
-  <Apparel_MiniTurret.label>射击精灵</Apparel_MiniTurret.label>
-  <!-- EN: 一个小型的悬浮炮塔，会复制你发射出的子弹，提高你的攻击频率 -->
-  <Apparel_MiniTurret.description>一个小型的悬浮炮塔，会复制你发射出的子弹，提高你的攻击频率</Apparel_MiniTurret.description>
-  <!-- EN: 能量护盾 -->
-  <Apparel_PowerShieldBelt.label>能量护盾</Apparel_PowerShieldBelt.label>
-  <!-- EN: ST星云特制的单人护盾，使用者可以抵挡任何攻击，同时使用者可以向外射击。 -->
-  <Apparel_PowerShieldBelt.description>ST星云特制的单人护盾，使用者可以抵挡任何攻击，同时使用者可以向外射击。</Apparel_PowerShieldBelt.description>
-  <!-- EN: 反射护盾 -->
-  <Apparel_ReturnShieldBelt.label>反射护盾</Apparel_ReturnShieldBelt.label>
-  <!-- EN: ST星云特制的单人护盾，可以将外界的子弹弹回，护盾的强度与使用者的研究能力有关 -->
-  <Apparel_ReturnShieldBelt.description>ST星云特制的单人护盾，可以将外界的子弹弹回，护盾的强度与使用者的研究能力有关</Apparel_ReturnShieldBelt.description>
+  <!-- EN: Shooting Sprite -->
+  <Apparel_MiniTurret.label>Shooting Sprite</Apparel_MiniTurret.label>
+  <!-- EN: A small floating turret that duplicates the bullets you fire, increasing your attack rate. -->
+  <Apparel_MiniTurret.description>A small floating turret that duplicates the bullets you fire, increasing your attack rate.</Apparel_MiniTurret.description>
+  <!-- EN: Energy Shield -->
+  <Apparel_PowerShieldBelt.label>Energy Shield</Apparel_PowerShieldBelt.label>
+  <!-- EN: A custom single-user shield developed by ST Nebula that allows the user to block any attack while still firing outward. -->
+  <Apparel_PowerShieldBelt.description>A custom single-user shield developed by ST Nebula that allows the user to block any attack while still firing outward.</Apparel_PowerShieldBelt.description>
+  <!-- EN: Reflective Shield -->
+  <Apparel_ReturnShieldBelt.label>Reflective Shield</Apparel_ReturnShieldBelt.label>
+  <!-- EN: A single-user shield specially designed by ST Nebula that deflects incoming bullets; the shield’s strength depends on the user’s research ability. -->
+  <Apparel_ReturnShieldBelt.description>A single-user shield specially designed by ST Nebula that deflects incoming bullets; the shield’s strength depends on the user’s research ability.</Apparel_ReturnShieldBelt.description>
 </LanguageData>

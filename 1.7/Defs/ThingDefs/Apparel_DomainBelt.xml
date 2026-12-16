@@ -3,8 +3,8 @@
   <!-- 便携立场 -->
   <ThingDef ParentName="ApparelBase">
     <defName>Apparel_DomainBelt</defName>
-    <label>虚弱立场</label>
-    <description>一个便携式的立场释放装置，可致使一定范围内的敌人虚弱.（需要基础的研究能力）</description>
+    <label>Weak Position</label>
+    <description>A portable stance-release device that weakens enemies within a certain range. (Requires basic research ability.)</description>
     <thingClass>Myth.StField</thingClass>
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/DomainBelt</texPath>
@@ -70,8 +70,8 @@
   </ThingDef>
   <ThingDef ParentName="ApparelBase">
     <defName>Apparel_EnergizingDomainBelt</defName>
-    <label>激励立场</label>
-    <description>一个便携式的立场释放装置，可以激励一定范围内的友军.（需要基础的研究能力）</description>
+    <label>Motivational Stance</label>
+    <description>A portable stance-release device that can inspire friendly units within a certain range. (Requires basic research.)</description>
     <thingClass>Myth.StField</thingClass>
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/DomainBelt</texPath>

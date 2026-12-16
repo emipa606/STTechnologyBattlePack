@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <!-- EN: 激励 -->
-  <STEnergizing.label>激励</STEnergizing.label>
-  <!-- EN: 激励 -->
-  <STEnergizing.description>激励</STEnergizing.description>
-  <!-- EN: 虚弱 -->
-  <STInfirmity.label>虚弱</STInfirmity.label>
-  <!-- EN: 虚弱 -->
-  <STInfirmity.description>虚弱</STInfirmity.description>
+  <!-- EN: Motivation -->
+  <STEnergizing.label>Motivation</STEnergizing.label>
+  <!-- EN: Motivation -->
+  <STEnergizing.description>Motivation</STEnergizing.description>
+  <!-- EN: Weakness -->
+  <STInfirmity.label>Weakness</STInfirmity.label>
+  <!-- EN: Weakness -->
+  <STInfirmity.description>Weakness</STInfirmity.description>
 </LanguageData>

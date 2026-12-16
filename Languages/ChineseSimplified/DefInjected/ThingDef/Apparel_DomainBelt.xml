@@ -9,4 +9,8 @@
   <Apparel_EnergizingDomainBelt.label>激励立场</Apparel_EnergizingDomainBelt.label>
   <!-- EN: 一个便携式的立场释放装置，可以激励一定范围内的友军.（需要基础的研究能力） -->
   <Apparel_EnergizingDomainBelt.description>一个便携式的立场释放装置，可以激励一定范围内的友军.（需要基础的研究能力）</Apparel_EnergizingDomainBelt.description>
+  <!-- EN: Weak Position -->
+  <!-- EN: A portable stance-release device that weakens enemies within a certain range. (Requires basic research ability.) -->
+  <!-- EN: Motivational Stance -->
+  <!-- EN: A portable stance-release device that can inspire friendly units within a certain range. (Requires basic research.) -->
 </LanguageData>

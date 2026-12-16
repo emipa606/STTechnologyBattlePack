@@ -3,8 +3,8 @@
   <!-- 手雷腰带 -->
   <ThingDef ParentName="ApparelBase">
     <defName>Apparel_FragGrenadeBelt</defName>
-    <label>手雷腰带</label>
-    <description>一条手雷腰带，可以每隔一段时间提供一个手雷，最多可存储6个，发射的精度与使用者的射击能力有关(需要拥有有7级的射击能力)</description>
+    <label>Grenade Belt</label>
+    <description>A grenade belt that provides one grenade at regular intervals; it can hold up to 6 grenades. The accuracy of the throw depends on the user’s shooting skill (requires a shooting skill of 7).</description>
     <thingClass>Myth.GrenadeBelt</thingClass>
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/Apparel_FragGrenadeBelt</texPath>
@@ -71,8 +71,8 @@
   </ThingDef>
   <ThingDef ParentName="ApparelBase">
     <defName>Apparel_MolotovGrenadeBelt</defName>
-    <label>燃烧瓶腰带</label>
-    <description>一条燃烧瓶腰带，可以每隔一段时间提供一个燃烧瓶，最多可存储6个，发射的精度与使用者的射击能力有关(需要拥有有5级的射击能力)</description>
+    <label>Molotov Belt</label>
+    <description>A Molotov belt that provides a Molotov cocktail at regular intervals; it can hold up to 6. The accuracy of the throw depends on the user’s shooting skill (requires a shooting skill of 5).</description>
     <thingClass>Myth.GrenadeBelt</thingClass>
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/Apparel_MolotovGrenadeBelt</texPath>
@@ -139,8 +139,8 @@
   </ThingDef>
   <ThingDef ParentName="ApparelBase">
     <defName>Apparel_EMPGrenadeBelt</defName>
-    <label>EMP手雷腰带</label>
-    <description>一条EMP手雷腰带，可以每隔一段时间提供一个EMP手雷，最多可存储6个，发射的精度与使用者的射击能力有关(需要拥有有3级的射击能力)</description>
+    <label>EMP Grenade Belt</label>
+    <description>An EMP grenade belt that dispenses one EMP grenade at regular intervals; it can hold up to 6 grenades. Firing accuracy depends on the user’s shooting skill (requires a shooting skill of at least Level 3).</description>
     <thingClass>Myth.GrenadeBelt</thingClass>
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/Apparel_EMPGrenadeBelt</texPath>

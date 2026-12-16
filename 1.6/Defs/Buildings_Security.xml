@@ -2,7 +2,7 @@
 <Defs>
   <ThingDef ParentName="BuildingBase">
     <defName>STTemporaryTurret</defName>
-    <label>临时炮塔</label>
+    <label>Temporary Turret</label>
     <thingClass>Building_TurretGun</thingClass>
     <drawerType>MapMeshAndRealTime</drawerType>
     <graphicData>
@@ -30,7 +30,7 @@
       <li Class="CompProperties_Forbiddable" />
       <li Class="CompProperties_Flickable" />
     </comps>
-    <description>一个临时炮塔</description>
+    <description>A temporary turret</description>
     <passability>PassThroughOnly</passability>
     <pathCost>50</pathCost>
     <castEdgeShadows>true</castEdgeShadows>
@@ -48,7 +48,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseWeaponTurret">
     <defName>Gun_TemporaryTurret</defName>
-    <label>临时炮塔用枪</label>
+    <label>Temporary Turret Gun</label>
     <graphicData>
       <texPath>Things/Building/Security/Gun_TemporaryTurret</texPath>
       <graphicClass>Graphic_Single</graphicClass>

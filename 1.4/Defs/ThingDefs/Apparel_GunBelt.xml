@@ -2,8 +2,8 @@
 <Defs>
   <ThingDef ParentName="ApparelBase">
     <defName>Apparel_DorpDotBelt</defName>
-    <label>炮塔信标腰带</label>
-    <description>一条最多可以储存三个信标腰带，可以召唤炮塔支援(需要拥有有1级的射击能力)</description>
+    <label>Turret Beacon Belt</label>
+    <description>A belt that can hold up to three beacons and can summon turret support (requires a Shooting skill of at least Level 1).</description>
     <thingClass>Myth.GrenadeBelt</thingClass>
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/Apparel_DorpDotBelt</texPath>

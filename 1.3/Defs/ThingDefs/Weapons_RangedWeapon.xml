@@ -2,8 +2,8 @@
 <Defs>
   <ThingDef ParentName="BaseGun">
     <defName>Gun_DorpDot</defName>
-    <label>炮塔信标发射器</label>
-    <description>一个一次性使用的炮塔坐标发射器，可最多同时召唤10个临时炮塔进行火力压制。</description>
+    <label>Turret Beacon Launcher</label>
+    <description>A single-use turret coordinate launcher that can summon up to 10 temporary turrets simultaneously to provide suppressive fire.</description>
     <graphicData>
       <texPath>Things/Item/Equipment/WeaponRanged/RocketLauncher</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -47,7 +47,7 @@
     </verbs>
     <tools>
       <li>
-        <label>枪管</label>
+        <label>Barrel</label>
         <capacities>
           <li>Blunt</li>
         </capacities>
@@ -59,7 +59,7 @@
   <!-- 手雷腰带 -->
   <ThingDef ParentName="BaseBullet">
     <defName>Bullet_DorpDot</defName>
-    <label>释放信标</label>
+    <label>Release Beacon</label>
     <thingClass>Myth.Projectile_Beacon</thingClass>
     <graphicData>
       <texPath>Things/Projectile/STLight</texPath>

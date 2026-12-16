@@ -3,8 +3,8 @@
   <HediffDef>
     <defName>STInfirmity</defName>
     <hediffClass>HediffWithComps</hediffClass>
-    <label>虚弱</label>
-    <description>虚弱</description>
+    <label>Weakness</label>
+    <description>Weakness</description>
     <defaultLabelColor>(0.8,0.8,0.8)</defaultLabelColor>
     <scenarioCanAdd>true</scenarioCanAdd>
     <maxSeverity>0.01</maxSeverity>
@@ -32,8 +32,8 @@
   <HediffDef>
     <defName>STEnergizing</defName>
     <hediffClass>HediffWithComps</hediffClass>
-    <label>激励</label>
-    <description>激励</description>
+    <label>Motivation</label>
+    <description>Motivation</description>
     <defaultLabelColor>(0.8,0.8,0.8)</defaultLabelColor>
     <scenarioCanAdd>true</scenarioCanAdd>
     <maxSeverity>0.1</maxSeverity>

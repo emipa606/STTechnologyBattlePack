@@ -13,4 +13,10 @@
   <Apparel_ReturnShieldBelt.label>反射护盾</Apparel_ReturnShieldBelt.label>
   <!-- EN: ST星云特制的单人护盾，可以将外界的子弹弹回，护盾的强度与使用者的研究能力有关 -->
   <Apparel_ReturnShieldBelt.description>ST星云特制的单人护盾，能够将外界的子弹弹回，护盾的强度与使用者的研究能力有关</Apparel_ReturnShieldBelt.description>
+  <!-- EN: Shooting Sprite -->
+  <!-- EN: A small floating turret that duplicates the bullets you fire, increasing your attack rate. -->
+  <!-- EN: Energy Shield -->
+  <!-- EN: A custom single-user shield developed by ST Nebula that allows the user to block any attack while still firing outward. -->
+  <!-- EN: Reflective Shield -->
+  <!-- EN: A single-user shield specially designed by ST Nebula that deflects incoming bullets; the shield’s strength depends on the user’s research ability. -->
 </LanguageData>

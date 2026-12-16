@@ -2,8 +2,8 @@
 <Defs>
   <ThingDef ParentName="ApparelBase">
     <defName>Apparel_PowerShieldBelt</defName>
-    <label>能量护盾</label>
-    <description>ST星云特制的单人护盾，使用者可以抵挡任何攻击，同时使用者可以向外射击。</description>
+    <label>Energy Shield</label>
+    <description>A custom single-user shield developed by ST Nebula that allows the user to block any attack while still firing outward.</description>
     <thingClass>Myth.EnergyShield</thingClass>
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/ShieldBelt/ShieldBelt</texPath>
@@ -52,8 +52,8 @@
   </ThingDef>
   <ThingDef ParentName="ApparelBase">
     <defName>Apparel_ReturnShieldBelt</defName>
-    <label>反射护盾</label>
-    <description>ST星云特制的单人护盾，可以将外界的子弹弹回，护盾的强度与使用者的研究能力有关</description>
+    <label>Reflective Shield</label>
+    <description>A single-user shield specially designed by ST Nebula that deflects incoming bullets; the shield’s strength depends on the user’s research ability.</description>
     <thingClass>Myth.Thinkingshield</thingClass>
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/ShieldBelt/ShieldBelt</texPath>
@@ -86,8 +86,8 @@
   <!-- 射击挂件 -->
   <ThingDef ParentName="ApparelBase">
     <defName>Apparel_MiniTurret</defName>
-    <label>射击精灵</label>
-    <description>一个小型的悬浮炮塔，会复制你发射出的子弹，提高你的攻击频率</description>
+    <label>Shooting Sprite</label>
+    <description>A small floating turret that duplicates the bullets you fire, increasing your attack rate.</description>
     <thingClass>Myth.Assist</thingClass>
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/ShieldBelt/ShieldBelt</texPath>
